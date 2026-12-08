@@ -15,8 +15,14 @@ defmodule Mix.Tasks.Nerves.Gen.Qemu do
         [fw_path] ->
           fw_path
 
+        [] ->
+          Nerves.Env.firmware_path()
+
         _ ->
-          Mix.shell().error("Command requires the firmware path as an input argument.")
+          Mix.shell().error(
+            "Multiple arguments provided. Task only accepts no arguments or the single firmware path as an argument."
+          )
+
           System.halt(1)
       end
 
@@ -44,7 +50,7 @@ defmodule Mix.Tasks.Nerves.Gen.Qemu do
       -smp 1 \
       -m 256M \
       -kernel #{bootloader} \
-      -netdev user,id=eth0 \
+      -netdev user,id=eth0,hostfwd=tcp:127.0.0.1:10022-:22 \
       -device virtio-net-device,netdev=eth0,mac=fe:db:ed:de:d0:01 \
       -global virtio-mmio.force-legacy=false \
       -drive if=none,file=#{disk},format=raw,id=vdisk \
