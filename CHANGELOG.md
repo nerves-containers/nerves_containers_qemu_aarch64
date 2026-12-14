@@ -1,20 +1,33 @@
 # Changelog
 
-## v0.5.5
+This system has its own version numbers. When upstream releases a new version, this system bumps the same part of its version: major, minor or patch. Kernel updates and our own changes bump the patch version.
+
+Before v1.0.0, this system used the version numbers of nerves_system_qemu_aarch64. Their sections keep upstream's notes and are named after it, for example `nerves_system_qemu_aarch64 v1.0.0`.
+
+## v1.0.0
+
+Based on [nerves_system_qemu_aarch64 v0.5.5](https://github.com/nerves-project/nerves_system_qemu_aarch64/releases/tag/v0.5.5). See its section below.
+
+* Changes
+  * Support Nerves 2.
+  * Enable the kernel options for legacy iptables and cgroup v1. Newer kernels make them opt-in, and balena-engine needs them.
+  * CI boots the system in QEMU and runs a container.
+
+## nerves_system_qemu_aarch64 v0.5.5
 
 This is a Linux kernel security release. It fixes CVE-2026-98232.
 
 * Package updates
   * Linux 6.18.66
 
-## v0.5.4
+## nerves_system_qemu_aarch64 v0.5.4
 
 This is an Erlang security and bug fix release.
 
 * Package updates
   * [nerves_system_br 1.35.5](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.35.5)
 
-## v0.5.3
+## nerves_system_qemu_aarch64 v0.5.3
 
 This is a security and bug fix release.
 
@@ -23,14 +36,14 @@ This is a security and bug fix release.
   * [Buildroot 2026.08.2](https://lore.kernel.org/buildroot/buildroot-2026.08.2-announce-1794940330@buildroot.org/T/)
   * [fwup 1.17.2](https://github.com/fwup-home/fwup/releases/tag/v1.17.2)
 
-## v0.5.2
+## nerves_system_qemu_aarch64 v0.5.2
 
 * Changes
   * Use Nerves 2 to create official system artifacts. Generated artifacts work
     on both Nerves 1 and Nerves 2 like in the previous release.
   * Publish SHA256 checksums (checksum.exs) to Hex.pm
 
-## v0.5.1
+## nerves_system_qemu_aarch64 v0.5.1
 
 This is a security and bug fix release.
 
@@ -39,7 +52,7 @@ This is a security and bug fix release.
   * [Buildroot 2026.08.1](https://lore.kernel.org/buildroot/buildroot-2026.08.1-announce-1792682049@buildroot.org/T/)
   * Linux 6.18.58
 
-## v0.5.0
+## nerves_system_qemu_aarch64 v0.5.0
 
 This is a major Buildroot update with security and feature updates throughout.
 
@@ -51,7 +64,7 @@ but your system might use something not tested by the officially supported ones.
   * [Buildroot 2026.08](https://lore.kernel.org/buildroot/878q5hf0yd.fsf@dell.be.48ers.dk/T/)
   * [Erlang/OTP 29.1.2](https://erlang.org/download/OTP-29.1.2.README.md)
 
-## v0.4.2
+## nerves_system_qemu_aarch64 v0.4.2
 
 This is a security and bug fix release.
 
@@ -61,14 +74,14 @@ This is a security and bug fix release.
 * Package updates
   * [nerves_system_br 1.34.4](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.34.4)
 
-## v0.4.1
+## nerves_system_qemu_aarch64 v0.4.1
 
 This is a security and bug fix release.
 
 * Package updates
   * [nerves_system_br 1.34.1](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.34.1)
 
-## v0.4.0
+## nerves_system_qemu_aarch64 v0.4.0
 
 This is a major update with security and feature updates throughout.
 
@@ -79,7 +92,7 @@ This is a major update with security and feature updates throughout.
   * linux 6.18.34
   * [Buildroot 2026.05](https://lore.kernel.org/buildroot/87fr2wpxhj.fsf@dell.be.48ers.dk/T/)
 
-## v0.3.5
+## nerves_system_qemu_aarch64 v0.3.5
 
 This is a security and bug fix release.
 
@@ -87,7 +100,7 @@ This is a security and bug fix release.
   * [nerves_system_br 1.33.9](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.33.9)
     * [Erlang/OTP 28.5.0.1](https://erlang.org/download/OTP-28.5.0.1.README.md)
 
-## v0.3.4
+## nerves_system_qemu_aarch64 v0.3.4
 
 This is a security and bug fix release.
 
@@ -99,7 +112,7 @@ This is a security and bug fix release.
   * [nerves_system_br 1.33.7](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.33.7)
     * [Erlang/OTP 28.5](https://erlang.org/download/OTP-28.5.README.md)
     * [fwup 1.16.0](https://github.com/fwup-home/fwup/releases/tag/v1.16.0)
-## v0.3.3
+## nerves_system_qemu_aarch64 v0.3.3
 
 This is a security update.
 
@@ -107,7 +120,7 @@ This is a security update.
   * [nerves_system_br 1.33.5](https://github.com/nerves-project/nerves_system_br/releases/tag/v1.33.5)
     * [Erlang/OTP 28.4.2](https://erlang.org/download/OTP-28.4.2.README.md)
     * [Buildroot 2025.11.3](https://lore.kernel.org/buildroot/124c21a6-5810-495e-8b85-f3db41afa1a9@rnout.be/T/)
-## v0.3.2
+## nerves_system_qemu_aarch64 v0.3.2
 
 This is a security update.
 
@@ -116,7 +129,7 @@ This is a security update.
     * [Erlang/OTP 28.4.1](https://erlang.org/download/OTP-28.4.1.README.md)
     * [Buildroot 2025.11.2](https://lore.kernel.org/buildroot/de9c890a-760a-4e6d-86b8-f8e5000a07ff@rnout.be/T/)
 
-## v0.3.1
+## nerves_system_qemu_aarch64 v0.3.1
 
 This is a security/bug fix release.
 
@@ -128,7 +141,7 @@ This is a security/bug fix release.
     * [Erlang/OTP 28.3.1](https://erlang.org/download/OTP-28.3.1.README.md)
     * [Buildroot 2025.11.1](https://lore.kernel.org/buildroot/f6496994-b279-46f4-b554-7dbe2df92782@rnout.be/T/)
 
-## v0.3.0
+## nerves_system_qemu_aarch64 v0.3.0
 
 This is a major Buildroot update. It should be a seamless update for most users.
 
@@ -145,7 +158,7 @@ This is a major Buildroot update. It should be a seamless update for most users.
     * [nerves_heart 2.5.0](https://github.com/nerves-project/nerves_heart/releases/tag/v2.5.0)
     * [boardid 1.15.0](https://github.com/nerves-project/boardid/releases/tag/v1.15.0)
 
-## v0.2.0
+## nerves_system_qemu_aarch64 v0.2.0
 
 This is a major Erlang and Buildroot update. This updates from Erlang/OTP 27 to
 Erlang/OTP 28.
@@ -163,7 +176,7 @@ Erlang/OTP 28.
   * [Erlang/OTP 28.1.1](https://erlang.org/download/OTP-28.1.1.README.md)
   * [Buildroot 2025.05.2](https://lore.kernel.org/buildroot/7bed9b2e-a9d3-476b-84d6-61134e2f726f@rnout.be/T/)
 
-## v0.1.1
+## nerves_system_qemu_aarch64 v0.1.1
 
 This is an important security/bug fix that addresses Erlang CVEs for the ssh
 module (see Erlang release notes).
@@ -180,6 +193,6 @@ module (see Erlang release notes).
   * [Erlang/OTP 27.3.4.3](https://erlang.org/download/OTP-27.3.4.3.README.md)
   * [Buildroot 2025.02.6](https://lore.kernel.org/buildroot/b051d400-debc-4269-975a-b2992eed8d61@rnout.be/T/)
 
-## v0.1.0
+## nerves_system_qemu_aarch64 v0.1.0
 
 Initial release
